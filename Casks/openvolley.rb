@@ -1,6 +1,6 @@
 cask "openvolley" do
-  version "26.12.19"
-  sha256 "24f2c0f7f72e3fd4c8fb34be392071e696968d5d7b8de0296a991a9a0fa3d20e"
+  version "26.12.20"
+  sha256 "b36fe870aed9c298df6e175d3422dda2fa412ba552b318c7fcb3127e62e3e7df"
 
   url "https://github.com/Lucanepa/openvolley/releases/download/desktop-v#{version}/OpenVolley.eScoresheet_#{version}_universal.dmg",
       verified: "github.com/Lucanepa/openvolley/"
